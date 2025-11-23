@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.glass-card {
+  @apply bg-white/20 backdrop-blur-md border border-white/30 shadow-lg;
+}
+
+.glass-table {
+  @apply bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl rounded-xl;
+}
+
+.glass-header {
+  @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-md;
+}
